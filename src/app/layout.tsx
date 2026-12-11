@@ -4,6 +4,7 @@ import "leaflet/dist/leaflet.css";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./globals.css";
 import "./refined.css";
+import "./phone-shell.css";
 export const metadata: Metadata = {
   title: `${brand.name} · ${brand.descriptor}`,
   description: "通过熟人和社区认识平台，按实际工作条件寻找适合自己的短期工作。",
