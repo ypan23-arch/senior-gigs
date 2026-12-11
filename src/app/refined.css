@@ -1,0 +1,1355 @@
+/* Quiet, warm minimalism. Existing navigation and accessible target sizes stay intact. */
+:root {
+  --paper: #f7f8f5;
+  --surface: #ffffff;
+  --ink: #252923;
+  --muted: #62685e;
+  --line: #e1e5dc;
+  --primary: #ffb900;
+  --primary-soft: #fff4d4;
+  --primary-ink: #665000;
+  --on-primary: #252923;
+  --radius: 6px;
+}
+.appShell .siteHeader {
+  background: var(--primary);
+  border-bottom: 0;
+}
+.appShell .brandButton > svg {
+  width: 34px;
+  height: 34px;
+  color: var(--ink);
+}
+.appShell .brandButton .brandName {
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+.appShell .brandButton .menuLabel {
+  font-size: 0.89rem;
+  font-weight: 400;
+  color: var(--ink);
+}
+.appShell .languageToggle {
+  width: 5.6rem;
+  min-width: 5.6rem;
+  background: rgb(255 255 255 / 25%);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--ink);
+}
+.appShell .pageTitle h1 {
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.4;
+}
+html:lang(en) .appShell :is(h1, h2, h3) {
+  font-family: var(--font-body);
+  letter-spacing: -0.02em;
+}
+.appShell .pageTitle .eyebrow {
+  font-size: 0.89rem;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+.appShell .pageTitle .tinyDot {
+  width: 6px;
+  height: 6px;
+}
+.appShell :is(.primary, .secondary) {
+  border-radius: 6px;
+  box-shadow: none;
+}
+.appShell .primary {
+  background: var(--primary);
+  border-color: transparent;
+  font-weight: 650;
+}
+.appShell .secondary {
+  color: var(--ink);
+  border-color: #bcc4b5;
+  background: var(--surface);
+}
+.appShell .mobilePreferences {
+  background: var(--primary);
+  border: 1px solid transparent;
+}
+.appShell .searchField {
+  background: var(--surface);
+  border: 1px solid #bcc4b5;
+  border-radius: 6px;
+}
+.appShell .searchField:focus-within {
+  outline: 3px solid var(--primary-ink);
+  outline-offset: 3px;
+}
+.appShell .listingOptions {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: var(--surface);
+}
+.appShell .jobListSection .filterChip {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.appShell .jobListSection .filterChip.active {
+  background: var(--primary);
+  border-color: transparent;
+  font-weight: 500;
+  color: var(--ink);
+}
+.appShell .resultHeading {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  color: var(--muted);
+}
+.appShell .resultHeading strong {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.appShell .jobCard {
+  padding: 18px;
+  border: 1px solid #d9ddd2;
+  border-bottom-color: #c4cabc;
+  border-radius: 6px;
+  background: linear-gradient(145deg, #ffffff, #fffef9);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 1px 2px rgb(37 41 35 / 7%),
+    0 5px 14px rgb(37 41 35 / 5%);
+}
+.appShell .jobGrid {
+  gap: 16px;
+  align-items: start;
+}
+.appShell a.jobCardLink[href] {
+  transition:
+    border-color 160ms,
+    box-shadow 160ms;
+}
+.appShell .jobCard .cardTop {
+  gap: 12px;
+  align-items: flex-start;
+}
+.appShell .jobCard .jobIcon {
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #495340;
+}
+.appShell .jobCard .jobTitleGroup .micro {
+  font-size: 0.89rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 4px 0 0;
+  line-height: 1.45;
+}
+.appShell .jobCard .jobTitleGroup h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+.appShell .jobCard .employerName {
+  font-size: inherit;
+  margin: 0;
+  color: var(--muted);
+}
+.appShell .jobCard .pay {
+  margin: 12px 0 6px;
+  padding: 0;
+  gap: 4px 8px;
+}
+.appShell .jobCard .pay strong {
+  font-size: 1.8rem;
+  line-height: 1.2;
+  letter-spacing: -0.055em;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.appShell .jobCard .pay span {
+  font-size: 0.89rem;
+  flex-basis: 120px;
+  color: var(--muted);
+}
+.appShell .jobCard .pieceworkBadge {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+  color: #665000;
+  line-height: 1.6;
+}
+.appShell .jobCard .jobMeta {
+  font-size: 1rem;
+  color: var(--ink);
+}
+.appShell .jobCard .jobMeta p {
+  gap: 10px;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+.appShell .jobCard .jobTime {
+  font-weight: 650;
+}
+.appShell .jobCard .jobTimeText {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  row-gap: 0;
+}
+.appShell .jobCard .jobLocation {
+  color: var(--muted);
+}
+.appShell .jobCard .jobMeta svg {
+  color: #6a7561;
+  margin-top: 5px;
+}
+.appShell .jobCard .matchSummary {
+  border: 0;
+  margin-top: 10px;
+  padding: 0 0 8px;
+}
+.appShell .jobCard .matchList.compact {
+  gap: 6px;
+}
+.appShell .jobCard .cardFooter {
+  border-top: 1px solid var(--line);
+  padding-top: 0;
+  margin-top: 8px;
+}
+.appShell .jobCard .cardFooter:empty {
+  display: none;
+}
+.appShell .jobCard .cardFooter .textLink {
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  justify-content: space-between;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.appShell
+  :is(
+    .formPanel,
+    .panel,
+    .applicationCard,
+    .applicationSidebar,
+    .communityMemberCard,
+    .employerPostCard
+  ) {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.appShell
+  :is(input:not([type="checkbox"]):not([type="file"]), select, textarea) {
+  border-color: #b5bfab;
+  border-radius: 6px;
+  background: var(--surface);
+}
+.appShell [aria-invalid="true"] {
+  border-color: #b52e26;
+}
+.appShell :is(.preferenceChecks, .certificateGrid) .checkRow {
+  background: transparent;
+  border: 1px solid transparent;
+  border-bottom-color: var(--line);
+  border-radius: 6px;
+}
+.appShell :is(.preferenceChecks, .certificateGrid) .checkRow:has(:checked),
+.appShell .choice.selected {
+  background: var(--primary-soft);
+  border-color: transparent;
+  box-shadow: none;
+}
+.appShell .steps {
+  gap: 10px;
+}
+.appShell .distancePreference {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  min-width: 0;
+}
+.appShell .distancePreference .checkRow {
+  margin: 0;
+}
+.appShell .distancePreference select:disabled {
+  opacity: 0.55;
+}
+.appShell .steps span {
+  height: 5px;
+  background: #e0e5d9;
+  border-radius: 5px;
+}
+.appShell .steps span:first-child,
+.appShell .steps span.done {
+  background: var(--primary);
+}
+.appShell .sideMenu {
+  background: var(--surface);
+}
+.appShell .sideMenu .drawerHeading {
+  background: var(--primary);
+  border-bottom: 1px solid var(--line);
+}
+.appShell .sideMenu .drawerLink {
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+  font-weight: 550;
+}
+.appShell :is(.actionDialog, .routeDialog) {
+  border-radius: 6px;
+  border-color: #d4dccd;
+  box-shadow: 0 24px 64px rgb(37 41 35 / 16%);
+}
+.appShell .arrivalCard {
+  background: var(--surface);
+  border: 0;
+  border-radius: 6px;
+}
+.appShell .arrivalTime {
+  background: #fff6df;
+  border-radius: 6px;
+}
+.appShell .preferenceSidebar {
+  background: var(--primary);
+  border: 0;
+  border-radius: 6px;
+}
+.appShell .preferenceSidebar .secondary {
+  background: var(--surface);
+}
+.appShell .welcomeHero {
+  background: #fff6df;
+  border-radius: 6px;
+}
+.appShell .entryCard {
+  border-radius: 6px;
+}
+.appShell :is(.entryIcon, .entryIcon.clay, .largeIcon) {
+  border-radius: 6px;
+  background: var(--primary-soft);
+}
+.appShell .qrCard {
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  padding: 30px 24px;
+}
+.appShell .qrCard h2 {
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+.appShell .qrCard .inviteQR {
+  display: block;
+  margin: 26px auto;
+  border: 0;
+  border-radius: 0;
+  background: white;
+}
+.appShell .qrCard a[download] {
+  margin-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .appShell .siteHeader {
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+  .appShell .listingHeading {
+    align-items: center;
+  }
+  .appShell .listingHeading h1 {
+    font-size: 1.75rem;
+  }
+  .appShell .mobileNav {
+    background: var(--surface);
+    border-top: 1px solid transparent;
+    box-shadow: none;
+    overflow: clip;
+  }
+  .appShell .mobileNav a {
+    position: relative;
+    isolation: isolate;
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  .appShell .mobileNav a[aria-current="page"] {
+    background: transparent;
+    color: var(--ink);
+    font-weight: 650;
+  }
+  /* One continuous glow extends behind the label and the bottom safe area. */
+  .appShell .mobileNav a::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 240ms cubic-bezier(0.2, 0.65, 0.3, 1);
+    inset: 0 -52px calc(-1 * max(env(safe-area-inset-bottom), var(--preview-bottom, 0px)));
+    background: radial-gradient(
+      ellipse 50% 80% at 50% 80%,
+      #ffb900 0%,
+      #ffc633 32%,
+      rgb(255 211 96 / 85%) 52%,
+      rgb(255 224 139 / 38%) 76%,
+      rgb(255 224 139 / 0%) 100%
+    );
+    pointer-events: none;
+  }
+  .appShell .mobileNav a[aria-current="page"]::before {
+    opacity: 1;
+  }
+  .appShell .mobileNav a[aria-current="page"] > svg {
+    stroke-width: 2;
+  }
+}
+@media (max-width: 360px) {
+  .appShell .jobCard {
+    padding: 16px;
+  }
+  .appShell .jobCard .cardTop {
+    gap: 12px;
+  }
+  .appShell .jobCard .jobIcon {
+    width: 34px;
+    height: 34px;
+  }
+  .appShell .listingHeading h1 {
+    font-size: 1.55rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .appShell a.jobCardLink[href] {
+    transition: none;
+  }
+}
+
+/* Open sections replace nested panels; inputs retain clear boundaries. */
+.appShell .formPanel {
+  padding-left: 0;
+  padding-right: 0;
+}
+.appShell .choice {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+}
+.appShell .choice.selected {
+  background: var(--primary);
+  border-color: transparent;
+}
+.appShell :is(.actionDialog, .routeDialog) {
+  border-radius: 10px;
+}
+.appShell .applicationCard {
+  border-bottom: 1px solid var(--line);
+}
+.appShell .settlementPanel {
+  border-left: 3px solid var(--primary);
+}
+.appShell .jobCard .cardFooter .textLink {
+  font-weight: 650;
+}
+.appShell .jobCard .cardFooter .textLink svg {
+  color: #665000;
+}
+
+/* Matte surfaces: static grain sits behind content, never over text or QR codes. */
+.appShell .jobSpeech {
+  margin: 0 0 20px;
+}
+.appShell .speechControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.appShell .speechControls button {
+  min-width: 50px;
+  min-height: 50px;
+  padding: 10px 16px;
+  font-size: 1rem;
+}
+.appShell .speechControls .speechToggle {
+  background-color: var(--primary-soft);
+  border-color: transparent;
+  color: var(--ink);
+}
+.appShell .speechError {
+  margin: 10px 0 0;
+  font-size: 1rem;
+  color: var(--muted);
+}
+.appShell .jobCard .jobCardBody {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  padding: 0;
+}
+.appShell .jobCard .cardFooter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(88px, 1fr);
+  gap: 10px;
+  align-items: start;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.appShell .jobCard .cardFooter .textLink {
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+.appShell .jobCard .compactSpeech {
+  min-width: 0;
+  margin: 0;
+}
+.appShell .compactSpeech .speechControls {
+  display: grid;
+  gap: 10px;
+}
+.appShell .compactSpeech .speechControls button {
+  width: 100%;
+  min-width: 50px;
+  padding: 10px 8px;
+  line-height: 1.4;
+}
+.appShell .compactSpeech svg {
+  flex-shrink: 0;
+}
+:root {
+  --paper: #f5f5ef;
+  --surface: #fffef9;
+  --matte-grain: url("/textures/matte-grain.svg");
+}
+body {
+  background-color: var(--paper);
+  background-image: var(--matte-grain);
+}
+.appShell
+  :is(
+    .primary,
+    .mobilePreferences,
+    .preferenceSidebar,
+    .drawerHeading,
+    .choice.selected
+  ) {
+  background-image:
+    var(--matte-grain),
+    linear-gradient(145deg, rgb(255 255 255 / 14%), transparent 75%);
+}
+.appShell
+  :is(
+    .secondary,
+    .welcomeHero,
+    .entryIcon,
+    .largeIcon,
+    .arrivalCard,
+    .arrivalTime
+  ) {
+  background-image: var(--matte-grain);
+}
+.appShell .jobCard {
+  background-color: #fffef9;
+  background-image:
+    var(--matte-grain),
+    linear-gradient(145deg, rgb(255 255 255 / 85%), rgb(246 245 234 / 45%));
+  border-color: #d9dccf;
+  border-bottom-color: #c8cebd;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 95%),
+    0 1px 2px rgb(43 48 30 / 6%),
+    0 5px 16px rgb(43 48 30 / 5%);
+}
+.appShell :is(.sideMenu, .actionDialog, .routeDialog, .mobileNav) {
+  background-color: #fafaf5;
+  background-image: var(--matte-grain);
+}
+@supports (backdrop-filter: blur(12px)) {
+  .appShell :is(.sideMenu, .actionDialog, .routeDialog, .mobileNav) {
+    background-color: rgb(250 250 245 / 95%);
+    backdrop-filter: blur(12px);
+  }
+}
+.appShell .mobileNav a[aria-current="page"] {
+  background: transparent;
+}
+.appShell .imageSlot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 5px;
+  background-color: #e8e9de;
+  background-image:
+    var(--matte-grain), linear-gradient(135deg, #f0efe5, #e1e5da);
+  box-shadow: inset 0 0 0 1px rgb(65 72 45 / 6%);
+  color: #939b88;
+}
+.appShell .imageSlot > svg {
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.appShell .jobCard .jobTitleGroup {
+  min-width: 0;
+}
+.appShell .homepageImage {
+  width: 100%;
+  height: 180px;
+  margin: 0 0 20px;
+  border-radius: 6px;
+}
+@media (max-width: 760px) {
+  .appShell .homepageImage {
+    height: 120px;
+    margin-bottom: 16px;
+  }
+}
+.appShell .invitationHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 80px;
+  gap: 16px;
+  align-items: center;
+  text-align: left;
+}
+.appShell .invitationHeading h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.appShell .invitationPhoto {
+  width: 80px;
+  height: 76px;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .appShell :is(.sideMenu, .actionDialog, .routeDialog, .mobileNav) {
+    background-color: #fafaf5;
+    backdrop-filter: none;
+  }
+}
+
+/* The homepage atmosphere is shared by every route. */
+.appShell {
+  background-image:
+    var(--matte-grain),
+    radial-gradient(
+      ellipse 105% 460px at 12% 0,
+      #ffb900 0%,
+      #ffd873 29%,
+      rgb(255 224 139 / 44%) 57%,
+      transparent 88%
+    );
+  background-repeat: repeat, no-repeat;
+}
+.appShell .siteHeader {
+  background: transparent;
+}
+.appShell.listingHome .languageToggle {
+  background: rgb(255 254 249 / 90%);
+  border: 1px solid rgb(71 64 36 / 22%);
+}
+.appShell .homeHero {
+  position: relative;
+  isolation: isolate;
+  min-height: 340px;
+  margin-bottom: 20px;
+}
+.appShell .homeHero h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 100%;
+  padding-top: 18px;
+  font-size: clamp(4.4rem, 8.5vw, 6.8rem);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -0.06em;
+  color: var(--ink);
+  pointer-events: none;
+}
+.appShell .homeHero .homepageImage {
+  position: absolute;
+  right: 0;
+  top: 42px;
+  bottom: 0;
+  width: 70%;
+  height: auto;
+  margin: 0;
+  border-radius: 160px 0 0 160px;
+  box-shadow: none;
+}
+.appShell .homeHero .homeSearch {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  bottom: 36px;
+  width: min(60%, 470px);
+  min-height: 58px;
+  padding: 0 16px;
+  gap: 12px;
+  background: rgb(255 254 249 / 96%);
+  border: 1px solid rgb(255 255 255 / 80%);
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgb(38 44 30 / 7%);
+}
+.appShell .homeSearch input {
+  font-size: 1.05rem;
+  min-width: 0;
+  min-height: 56px;
+  background: transparent;
+}
+.appShell.listingHome .jobListSection .filterRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.appShell.listingHome .jobListSection .filterChip {
+  grid-column: auto;
+  min-width: 50px;
+  min-height: 50px;
+  padding: 10px 4px;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.appShell.listingHome .jobListSection .filterChip.active {
+  background: var(--primary);
+  background-image: var(--matte-grain);
+}
+.appShell.listingHome .categoryLabel {
+  display: block;
+  max-width: 100%;
+  margin-inline: auto;
+}
+@media (min-width: 761px) {
+  .appShell .homeHero .homepageImage {
+    --image-position: 58% 25%;
+  }
+}
+.appShell.listingHome .resultHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  margin: 0 0 14px;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+.appShell.listingHome .resultHeading p {
+  margin: 0;
+}
+.appShell.listingHome .resultHeading strong {
+  font-size: 1.4rem;
+  padding: 0 3px;
+}
+.appShell.listingHome .listingOptions {
+  min-width: 0;
+  background: transparent;
+}
+.appShell.listingHome .listingOptions summary {
+  font-size: 0.89rem;
+  padding: 10px;
+}
+.appShell.listingHome .listingOptions[open] {
+  background: var(--surface);
+}
+.appShell.listingHome .filterApplied {
+  display: block;
+  margin-left: 0;
+  max-width: 220px;
+}
+@media (max-width: 760px) {
+  .appShell.listingHome .jobsMain {
+    padding-top: 14px;
+  }
+  .appShell .homeHero {
+    min-height: 320px;
+    margin-bottom: 14px;
+  }
+  .appShell .homeHero h1 {
+    font-size: clamp(4rem, 23vw, 5.2rem);
+  }
+  html:lang(en) .appShell .homeHero h1 {
+    font-size: clamp(3.2rem, 18vw, 4.4rem);
+    letter-spacing: -0.045em;
+  }
+  .appShell .homeHero .homepageImage {
+    right: -20px;
+    top: 44px;
+    width: 88%;
+    border-radius: 150px 0 0 150px;
+  }
+  .appShell .homeHero .homeSearch {
+    width: 77%;
+    bottom: 34px;
+    padding: 0 12px;
+  }
+  .appShell .mobileNav {
+    padding-top: 0;
+    padding-bottom: max(0px, env(safe-area-inset-bottom));
+    border-top: 1px solid transparent;
+  }
+  .appShell .mobileNav a {
+    min-height: 72px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 6px 6px 0 0;
+  }
+  .appShell .mobileNav a[aria-current="page"] {
+    background: transparent;
+  }
+}
+@media (max-width: 360px) {
+  .appShell .homeHero {
+    min-height: 294px;
+  }
+  .appShell .homeHero .homepageImage {
+    right: -16px;
+  }
+  .appShell.listingHome .jobListSection .filterChip {
+    font-size: 0.89rem;
+  }
+  .appShell.listingHome .listingOptions summary {
+    font-size: 0.85rem;
+    padding: 10px 6px;
+  }
+}
+@media (max-width: 360px) {
+  html.largeText:lang(zh) .appShell.listingHome .categoryLabel {
+    width: 2em;
+  }
+}
+
+/* Shared hierarchy and surfaces for worker, employer and community flows. */
+.appShell button.textLink {
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius);
+  color: var(--ink);
+}
+.appShell .pageTitle h1 {
+  font-size: clamp(2.2rem, 5.6vw, 3.2rem);
+  font-weight: 750;
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+.appShell .pageTitle {
+  margin-bottom: 28px;
+}
+.appShell .welcomeHero {
+  background: transparent;
+  padding-inline: 0;
+}
+.appShell .welcomeHero h1,
+html:lang(en) .appShell .welcomeHero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+.appShell .welcomePhoto {
+  width: 100%;
+  height: clamp(230px, 30vw, 340px);
+  border-radius: 140px 6px 6px 140px;
+  --image-position: 58% 40%;
+}
+.appShell :is(.applicationCard, .employerPost, .communityMemberList > li, .entryCard, .qrCard, .communityCode) {
+  border: 1px solid #d9dccf;
+  border-bottom-color: #c8cebd;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  background-image: var(--matte-grain), linear-gradient(145deg, rgb(255 255 255 / 85%), rgb(246 245 234 / 45%));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 95%), 0 1px 2px rgb(43 48 30 / 6%), 0 5px 16px rgb(43 48 30 / 5%);
+}
+.appShell :is(.employerHero, .invitationPanel, .communityIdentity) {
+  border: 1px solid rgb(255 255 255 / 75%);
+  border-radius: var(--radius);
+  background-color: rgb(255 254 249 / 65%);
+  background-image: var(--matte-grain);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%), 0 4px 16px rgb(41 48 28 / 5%);
+}
+.appShell :is(.employerFormMark, .communityIdentity > span, .communityFilters button, .communityTabs a, .employerListings .filterChip) {
+  border-radius: var(--radius);
+}
+.appShell :is(.communityFilters button[aria-pressed="true"], .communityTabs a[aria-current="page"], .employerListings .filterChip.active) {
+  background-color: var(--primary);
+  background-image: var(--matte-grain);
+  border-color: transparent;
+  color: var(--ink);
+}
+.appShell :is(.actionDialog, .routeDialog, .sideMenu) {
+  background-color: var(--surface);
+  background-image: var(--matte-grain), radial-gradient(ellipse 110% 280px at 10% 0, #ffd15a 0%, rgb(255 224 139 / 44%) 45%, transparent 90%);
+  background-repeat: repeat, no-repeat;
+}
+.appShell .sideMenu .drawerHeading {
+  background: transparent;
+  border-bottom-color: transparent;
+}
+.appShell .sideMenu .drawerHeading h2 {
+  font-size: 1.8rem;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+.appShell .secondary:not(.languageToggle) {
+  background-color: rgb(255 254 249 / 72%);
+  background-image: var(--matte-grain);
+  border-color: rgb(102 112 89 / 32%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%);
+}
+@supports (backdrop-filter: blur(18px)) {
+  .appShell :is(.employerHero, .invitationPanel, .communityIdentity) {
+    -webkit-backdrop-filter: blur(18px) saturate(125%);
+    backdrop-filter: blur(18px) saturate(125%);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .appShell :is(.employerHero, .invitationPanel, .communityIdentity, .secondary:not(.languageToggle)) {
+    background-color: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Transparent glass controls, with an opaque fallback for older browsers. */
+.appShell .sideMenu .menuClose,
+.appShell .languageToggle,
+.appShell.listingHome .languageToggle,
+.appShell .homeHero .homeSearch {
+  background: #fffef9;
+  border: 1px solid rgb(255 255 255 / 70%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 70%),
+    0 4px 16px rgb(41 48 28 / 8%);
+}
+@supports (
+  (backdrop-filter: blur(18px)) or (-webkit-backdrop-filter: blur(18px))
+) {
+  .appShell .sideMenu .menuClose,
+.appShell .languageToggle,
+  .appShell.listingHome .languageToggle,
+  .appShell .homeHero .homeSearch {
+    background: rgb(255 254 249 / 48%);
+    background-image: var(--matte-grain);
+    -webkit-backdrop-filter: blur(18px) saturate(125%);
+    backdrop-filter: blur(18px) saturate(125%);
+  }
+}
+.appShell .homeSearch input::placeholder {
+  color: #4e5549;
+  opacity: 1;
+}
+.appShell .homeHero .homeSearch:focus-within {
+  outline: none;
+}
+.appShell .homeHero .homeSearch input[type="search"] {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .appShell .sideMenu .menuClose,
+.appShell .languageToggle,
+  .appShell.listingHome .languageToggle,
+  .appShell .homeHero .homeSearch {
+    background: #fffef9;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Preview chrome overlays the app, so it never paints a second gradient. */
+@media (max-width: 760px) {
+  .appShell .siteHeader {
+    padding-top: calc(14px + var(--preview-top, 0px));
+  }
+  .appShell .sideMenu {
+    padding-top: var(--preview-top, 0px);
+    padding-bottom: var(--preview-bottom, 0px);
+  }
+  .appShell .sideMenu .drawerHeading {
+    margin-top: 0;
+  }
+  .appShell .mobileNav {
+    padding: 0 0 max(env(safe-area-inset-bottom), var(--preview-bottom, 0px));
+    background: var(--paper);
+    backdrop-filter: none;
+  }
+  .appShell .mobileNav a[aria-current="page"]::after {
+    content: none;
+  }
+  .appShell:has(.mobileNav) .mainContent {
+    padding-bottom: calc(
+      110px + max(env(safe-area-inset-bottom), var(--preview-bottom, 0px))
+    );
+  }
+}
+
+/* Short, low-travel menu motion, including the modal backdrop on exit. */
+.appShell .sideMenu[open] {
+  animation: menuSoftIn 260ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+}
+.appShell .sideMenu[open]::backdrop {
+  animation: veilIn 260ms ease-out both;
+}
+.appShell .sideMenu[open][data-phase="closing"] {
+  animation: menuSoftOut 220ms cubic-bezier(0.4, 0, 0.6, 1) both;
+}
+.appShell .sideMenu[open][data-phase="closing"]::backdrop {
+  animation: veilOut 220ms ease-in both;
+}
+.appShell .loading {
+  animation: veilIn 280ms ease-out both;
+}
+@keyframes menuSoftIn {
+  from { opacity: 0; transform: translateX(-6px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes menuSoftOut {
+  from { opacity: var(--menu-exit-opacity, 1); transform: var(--menu-exit-transform, translateX(0)); }
+  to { opacity: 0; transform: translateX(-4px); }
+}
+@keyframes veilIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes veilOut {
+  from { opacity: var(--veil-exit-opacity, 1); }
+  to { opacity: 0; }
+}
+
+/* View snapshots crossfade; live glass/photo ancestors never change opacity. */
+::view-transition { pointer-events: none; }
+::view-transition-group(root) { animation: none; }
+::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) {
+  animation: viewCrossfade 260ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  mix-blend-mode: normal;
+}
+@keyframes viewCrossfade { from { opacity: 0; } to { opacity: 1; } }
+.appShell .motionDialog:not(.sideMenu)[open] {
+  animation: dialogSoftIn 240ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+}
+.appShell .motionDialog:not(.sideMenu)[open]::backdrop {
+  animation: veilIn 240ms ease-out both;
+}
+.appShell .motionDialog:not(.sideMenu)[open][data-phase="closing"] {
+  animation: dialogSoftOut 200ms ease-in both;
+}
+.appShell .motionDialog:not(.sideMenu)[open][data-phase="closing"]::backdrop {
+  animation: veilOut 200ms ease-in both;
+}
+@keyframes dialogSoftIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes dialogSoftOut {
+  from { opacity: var(--menu-exit-opacity, 1); transform: var(--menu-exit-transform, translateY(0)); }
+  to { opacity: 0; transform: translateY(3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+}
+
+/* Refined navigation, full-width availability, and softly frosted actions. */
+.appShell .homeHero { overflow: clip; overflow-clip-margin: 20px; }
+@media (max-width: 360px) { .appShell .homeHero { overflow-clip-margin: 16px; } }
+.appShell .icon-preferences circle { fill: none; }
+.appShell [aria-current="page"] .icon-preferences circle { fill: currentColor; }
+.appShell .brandButton > svg { width: 38px; height: 38px; align-self: start; margin-top: 1px; }
+.appShell .homeHero h1 {
+  text-shadow: 0 0 2px rgb(255 255 255 / 95%), 0 0 12px rgb(255 255 255 / 85%), 0 4px 24px rgb(255 255 255 / 70%);
+}
+.appShell .homeHero .homepageImage { right: -44px; top: 74px; width: 67%; --image-position: 42% 40%; }
+.appShell .preferencesPage fieldset { width: 100%; margin-inline: 0; }
+.appShell .preferencesPage .choiceGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; }
+.appShell .preferencesPage .days .choice:last-child { grid-column: 1 / -1; }
+.appShell .preferencesPage .choice { padding: 12px 6px; min-width: 0; margin: 0; justify-content: center; }
+.appShell .preferencesPage .periods .choice { flex-direction: column; gap: 8px; }
+.appShell .successIcon {
+  background: rgb(255 254 249 / 48%);
+  border: 1px solid rgb(255 255 255 / 80%);
+  box-shadow: inset 0 1px 0 #fff, 0 6px 24px rgb(41 48 28 / 9%);
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  backdrop-filter: blur(18px) saturate(125%);
+  color: #252923;
+}
+.appShell .successIcon svg { stroke-width: 2.6; }
+.appShell :is(.primary, .mobilePreferences, .choice.selected, .filterChip.active, .communityFilters button[aria-pressed="true"], .communityTabs a[aria-current="page"]),
+.appShell.listingHome .jobListSection .filterChip.active {
+  background: #ffb900;
+  background-image: var(--matte-grain);
+  border: 1px solid rgb(255 255 255 / 55%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 55%), 0 3px 12px rgb(124 91 0 / 7%);
+}
+@supports ((backdrop-filter: blur(18px)) or (-webkit-backdrop-filter: blur(18px))) {
+  .appShell :is(.primary, .mobilePreferences, .choice.selected, .filterChip.active, .communityFilters button[aria-pressed="true"], .communityTabs a[aria-current="page"]),
+  .appShell.listingHome .jobListSection .filterChip.active {
+    background-color: rgb(255 185 0 / 82%);
+    -webkit-backdrop-filter: blur(18px) saturate(125%);
+    backdrop-filter: blur(18px) saturate(125%);
+  }
+}
+@media (max-width: 760px) {
+  .appShell .homeHero .homepageImage { right: -88px; top: 96px; width: 84%; --image-position: 20% 40%; }
+  .appShell .mobileNav { overflow: visible; }
+  .appShell .mobileNav a::before {
+    inset: -42px -52px calc(-1 * max(env(safe-area-inset-bottom), var(--preview-bottom, 0px)));
+    background: radial-gradient(ellipse 50% 55% at 50% 55%, #ffb900 0%, #ffbd12 35%, rgb(255 205 70 / 88%) 54%, rgb(255 224 139 / 38%) 78%, rgb(255 224 139 / 0%) 100%);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .appShell :is(.primary, .mobilePreferences, .choice.selected, .filterChip.active, .communityFilters button[aria-pressed="true"], .communityTabs a[aria-current="page"]),
+  .appShell.listingHome .jobListSection .filterChip.active { background-color: #ffb900; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .appShell .successIcon { background: #fffef9; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+.appShell .bookingCard { padding: 0; overflow: hidden; border-radius: 10px; margin-bottom: 24px; }
+.appShell .bookingMap { position: relative; display: block; width: 100%; height: 190px; padding: 0; border: 0; border-radius: 0; background: #e9ece4; color: var(--ink); overflow: hidden; }
+.appShell .bookingMap > svg { display: block; width: 100%; height: 100%; }
+.appShell .bookingMapLabel { position: absolute; top: 14px; left: 16px; padding: 4px 8px; background: rgb(255 255 255 / 80%); border-radius: 4px; font-size: .78rem; font-weight: 500; }
+.appShell .bookingMapAction { position: absolute; right: 12px; bottom: 12px; display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: rgb(255 254 249 / 82%); backdrop-filter: blur(12px); border: 1px solid #fff; border-radius: 6px; font-size: .88rem; }
+.appShell .bookingBody { padding: 20px; }
+.appShell .bookingStatus { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+.appShell .bookingStatus > span { display: inline-flex; align-items: center; gap: 6px; font-weight: 650; font-size: .9rem; }
+.appShell .bookingStatus small { font-size: .75rem; color: var(--muted); }
+.appShell .bookingDate { margin: 0 0 5px; font-weight: 550; }
+.appShell .bookingTime { margin: 0 0 18px; font-size: 2.15rem; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
+.appShell .bookingTime span { font-size: 1.2rem; font-weight: 500; margin-left: 4px; }
+.appShell .bookingBody h2 { margin: 0 0 10px; font-size: 1.3rem; }
+.appShell .bookingLocation { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 10px; color: var(--muted); }
+.appShell .bookingLocation svg { flex: none; margin-top: 3px; }
+.appShell .bookingPay { margin: 0 0 20px; font-weight: 650; }
+.appShell .bookingBody .primary { justify-content: space-between; gap: 10px; }
+.appShell .applicationsPage .emptyState { padding: 24px 0; }
+
+/* Contained selection, matching availability cells, and a lean detail page. */
+@media (max-width:760px) {
+  .appShell .mobileNav { overflow: clip; }
+  .appShell .mobileNav a { overflow: hidden; border-radius: 6px; }
+  .appShell .mobileNav a::before {
+    inset: 0;
+    border-radius: 6px;
+    background: linear-gradient(145deg, rgb(255 185 0 / 82%), rgb(255 208 81 / 60%));
+    box-shadow: inset 0 0 12px 5px rgb(247 248 245 / 44%);
+  }
+}
+.appShell .preferencesPage .days .choice:last-child { grid-column: auto; }
+.appShell .preferencesPage .choice,
+.appShell .preferencesPage .periods .choice { flex-direction: row; justify-content: center; gap: 4px; padding: 6px 4px; min-height: 52px; flex-wrap: nowrap; line-height: 1.3; }
+.appShell :is(.choice.selected,.filterChip.active,.communityFilters button[aria-pressed="true"],.communityTabs a[aria-current="page"]) { border-color: transparent; box-shadow: none; }
+.appShell :is(.checkRow,.compareCheck):has(:checked) { border-color: transparent; }
+.appShell :is(button,a,input,select,textarea,summary) { -webkit-tap-highlight-color: transparent; }
+.appShell :is(button,a,input,select,textarea,summary):focus,
+.appShell :is(.checkRow,.choice,.compareCheck,.photoUpload,.searchField):focus-within { outline: none !important; }
+html[data-input="keyboard"] .appShell :is(button,a,input,select,textarea,summary):focus-visible { outline: 3px solid var(--primary-ink) !important; outline-offset: 3px; }
+html[data-input="keyboard"] .appShell .bookingMap:focus-visible { outline-offset: -4px; }
+html:lang(en) .appShell .homeHero h1 { font-size: clamp(4.5rem, 9vw, 7.3rem); line-height: 1.04; letter-spacing: .01em; }
+.appShell .homeHero .findLine, .appShell .homeHero .workLine { display: block; }
+.appShell .homeHero .workLine { margin-left: .30em; }
+@media (max-width:760px) {
+  html:lang(en) .appShell .homeHero h1 { font-size: clamp(3.7rem, 21vw, 5.2rem); padding-top: 12px; }
+}
+.appShell .conciseJobDetail { max-width: 760px; }
+.appShell .conciseJobDetail .pageTitle { margin-bottom: 18px; }
+.appShell .conciseJobDetail .pageTitle h1 { font-size: clamp(1.6rem,5vw,2rem); line-height: 1.35; }
+.appShell .conciseJobDetail .pageTitle .subtitle { font-size: .9rem; color: var(--muted); margin-top: 7px; }
+.appShell .detailPayRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.appShell .detailPayRow .pay { margin: 0; }
+.appShell .detailPayRow .pay strong { font-size: 2rem; }
+.appShell .detailPayRow .jobSpeech { margin: 0; }
+.appShell .detailPayment { margin: 8px 0 18px; font-size: .9rem; color: var(--muted); }
+.appShell .detailPayment > span { display: block; margin-top: 4px; }
+.appShell .essentialFacts { padding: 16px 0; border-block: 1px solid var(--line); }
+.appShell .essentialFacts p { display: flex; align-items: flex-start; gap: 12px; margin: 0; line-height: 1.6; }
+.appShell .essentialFacts p+p { margin-top: 12px; }
+.appShell .essentialFacts svg { flex-shrink: 0; margin-top: 4px; }
+.appShell .essentialFacts strong, .appShell .essentialFacts span > span, .appShell .essentialFacts small { display: block; }
+.appShell .essentialFacts small { color: var(--muted); font-size: .8rem; }
+.appShell .briefSection { margin-top: 20px; }
+.appShell .briefSection h2 { font-size: 1.06rem; margin: 0 0 10px; }
+.appShell .briefSection p { margin: 0; line-height: 1.7; }
+.appShell .briefSection .matchList { margin: 0; }
+.appShell .detailSecondary { margin: 22px 0; border-top: 1px solid var(--line); }
+.appShell .detailDisclosure { border-bottom: 1px solid var(--line); }
+.appShell .detailDisclosure + .detailDisclosure { margin-top: 10px; }
+.appShell .detailDisclosure summary { padding: 12px 0; font-weight: 550; }
+.appShell .detailDisclosure > p { font-size: .95rem; line-height: 1.65; }
+.appShell .detailActions { display: grid; gap: 10px; }
+
+/* Shared typography and quiet flat selections. */
+.appShell .homeHero h1 { letter-spacing: .035em; }
+.appShell .jobListSection .filterChip.active,
+.appShell.listingHome .jobListSection .filterChip.active { font-weight: 700; }
+.appShell .preferencesPage .choice { position: relative; }
+.appShell .preferencesPage .choice input { width: 18px; height: 18px; flex: 0 0 18px; margin: 0; }
+.appShell .preferencesPage .choice span { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .appShell .mobileNav { border-top: 0; }
+  .appShell .mobileNav a { border: 0; }
+}
+/* Keep full English time names readable in the flat cells. */
+.appShell .preferencesPage .choice { font-weight: 500; padding-inline: 2px; }
+.appShell .preferencesPage .choice input { width: 16px; height: 16px; flex-basis: 16px; }
+@media (max-width: 360px) {
+  html:lang(en) .appShell .preferencesPage .choice input {
+    position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden;
+  }
+  html[data-input="keyboard"]:lang(en) .appShell .preferencesPage .choice:has(:focus-visible) {
+    outline: 3px solid var(--primary-ink) !important; outline-offset: 3px;
+  }
+}
+
+/* Calm menu controls and a quiet end to each list. */
+.appShell .sideMenu .drawerLink[href="#/become-employer"] { background: transparent; border: 0; border-bottom: 1px solid var(--line); box-shadow: none; }
+.appShell .jobListEnd { width: 100%; border: 0; border-top: 1px solid #b7bcb4; margin: 32px 0 20px; }
+.appShell .sideMenu .aboutSection { padding-bottom: 0; }
+.appShell .sideMenu .aboutToggle { display: block; width: 100%; min-height: 50px; padding: 10px 0; border: 0; background: transparent; text-align: left; font-weight: 650; color: var(--ink); }
+.appShell .aboutReveal { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 280ms cubic-bezier(.2,.65,.3,1), opacity 220ms ease; }
+.appShell .aboutReveal[data-open="true"] { grid-template-rows: 1fr; opacity: 1; }
+.appShell .aboutContent { min-height: 0; overflow: hidden; }
+.appShell .aboutContent p { margin: 0; padding: 8px 0 18px; }
+@media (prefers-reduced-motion: reduce) { .appShell .aboutReveal { transition: none; } }
+
+/* Contextual guide: no modal, no scrim, no replacement interface. */
+.appShell .sideMenu .tutorialMenuLink { display: block; width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; color: var(--ink); }
+.coachLayer { position: fixed; inset: 0; z-index: 110; pointer-events: none; opacity: 1; transition: opacity 180ms ease; }
+.coachLayer[data-closing="true"] { opacity: 0; }
+.coachHighlight { position: absolute; pointer-events: none; border: 2px solid #e6a700; border-radius: 8px; box-shadow: 0 0 0 4px rgb(255 185 0 / 12%); }
+.appShell .coachPanel { position: absolute; pointer-events: auto; width: min(320px, calc(100% - 24px)); max-height: calc(100dvh - 40px); padding: 12px 14px 14px; border: 1px solid #e1d5b3; border-radius: 8px; background: rgb(255 254 248 / 96%); color: var(--ink); box-shadow: 0 16px 42px rgb(31 29 19 / 32%), 0 4px 12px rgb(31 29 19 / 20%); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); animation: coachCopyIn 200ms ease both; }
+.coachPanel::after { content: ""; position: absolute; left: var(--coach-arrow); top: -8px; width: 14px; height: 14px; background: #fffef8; border-top: 1px solid #e1d5b3; border-left: 1px solid #e1d5b3; transform: translateX(-50%) rotate(45deg); pointer-events: none; }
+.coachPanel[data-above="true"]::after { top: auto; bottom: -8px; transform: translateX(-50%) rotate(225deg); }
+.coachHeading { display: flex; align-items: center; gap: 10px; }
+.appShell .coachHeading h2 { flex: 1; min-width: 0; font-size: 1rem; line-height: 1.35; margin: 0; font-weight: 700; }
+.coachHeading h2 span { display: block; font-size: .72rem; color: #746240; font-weight: 500; margin-bottom: 3px; }
+.appShell .coachSkip { flex: 0 0 auto; min-width: 50px; min-height: 50px; padding: 8px 4px; border: 0; background: transparent; color: #535649; font-size: .9rem; box-shadow: none; white-space: nowrap; }
+.coachPanel > p { font-size: .94rem; line-height: 1.55; margin: 10px 0 14px; }
+.coachActions { display: flex; gap: 10px; }
+.appShell .coachActions .primary { flex: 1; min-width: 0; padding: 10px 8px; font-size: .92rem; line-height: 1.35; }
+.appShell .coachPrevious { flex: 0 0 50px; padding: 10px; min-width: 50px; }
+.coachPrevious svg { transform: rotate(180deg); }
+@keyframes coachCopyIn { from { opacity: .3; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .coachLayer { transition: none; } .appShell .coachPanel { animation: none; } }
+@media (prefers-reduced-transparency: reduce) { .appShell .coachPanel { background: #fffef8; backdrop-filter: none; -webkit-backdrop-filter: none; } }
+
+/* S833 geometry stays hollow in the outline state; fill is opt-in for selected navigation. */
+.s833Icon { fill: none; flex-shrink: 0; }
+.s833Line { display: inline; fill: none; }
+.s833Filled { display: none; }
+.appShell :is(.mobileNav,.desktopNav) [aria-current="page"] .s833Line { display: none; }
+.appShell :is(.mobileNav,.desktopNav) [aria-current="page"] .s833Filled { display: inline; }
+.appShell .homeSearch .s833Icon { fill: none; color: #252923; }
+.appShell .jobCard .jobCardHeader { display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: 10px; margin-bottom: 10px; }
+.appShell .jobCard .jobCardHeader:has(.iconOnlySpeech) { grid-template-columns: minmax(0,1fr) 50px; }
+.appShell .jobCardHeader .jobHeadingLink { display: block; min-width: 0; min-height: 50px; padding: 0; color: inherit; text-decoration: none; border: 0; box-shadow: none; }
+.appShell .jobCard .cardTop { gap: 10px; }
+.appShell .jobCard .jobIcon { width: 40px; height: 40px; flex: 0 0 40px; color: #252923; }
+.appShell .jobCard .jobIcon svg { width: 40px; height: 40px; filter: none; }
+.appShell .jobCard .jobTitleGroup h2 { margin: 0; font-size: 1.19rem; letter-spacing: 0; }
+.appShell .jobCard .jobTitleGroup .micro { font-size: .79rem; line-height: 1.5; margin-top: 4px; }
+.appShell .jobCard .pay { margin: 6px 0 10px; color: #252923; text-shadow: none; }
+.appShell .jobCard .pay strong { font-weight: 750; letter-spacing: -.035em; }
+.appShell .jobCard .pay span { color: #252923; flex-basis: auto; font-weight: 550; }
+.appShell .jobCard .jobLocation { font-size: .8rem; line-height: 1.5; }
+.appShell .jobCard .jobLocation svg { margin-top: 1px; }
+.appShell .jobCard .matchSummary { margin-top: 24px; padding-bottom: 0; }
+.appShell .jobCard .cardFooter { display: block; border: 0; margin-top: 22px; padding-top: 0; }
+.appShell .jobCard .cardFooter .primary { min-height: 54px; justify-content: space-between; text-align: left; padding: 12px 16px; }
+.appShell .iconOnlySpeech { position: relative; width: 50px; margin: 0; }
+.appShell .iconOnlySpeech .speechControls { display: block; }
+.appShell .jobCard .iconOnlySpeech .speechToggle { width: 50px; height: 50px; min-height: 50px; min-width: 50px; padding: 0 8px 16px; align-items: flex-start; border: 0; background: transparent; box-shadow: none; color: #ffb900; }
+.appShell .iconOnlySpeech .speechToggle svg { width: 34px; height: 34px; flex-shrink: 0; }
+.iconOnlySpeech .s833Line { display: none; }
+.iconOnlySpeech .s833Filled { display: inline; }
+.appShell .iconOnlySpeech .speechError { position: absolute; right: 0; top: 52px; z-index: 5; width: min(260px,70vw); padding: 12px; margin: 0; border-radius: 6px; background: #fffdf5; border: 1px solid #d8d4c5; box-shadow: 0 4px 15px #0001; font-size: .85rem; }
+.appShell .bookingBody { padding: 14px 20px 8px; }
+.appShell .bookingDate { font-size: 1.05rem; font-weight: 700; margin-bottom: 5px; }
+.appShell .bookingTime { font-size: clamp(2.65rem,10vw,3.35rem); margin-bottom: 12px; line-height: 1.1; letter-spacing: -.035em; }
+.appShell .bookingTime span { font-size: 1.5rem; margin-left: 2px; font-weight: 500; }
+.appShell .bookingBody h2 { font-size: 1.35rem; line-height: 1.4; margin-bottom: 6px; }
+.appShell .bookingLocation { font-size: .9rem; margin-bottom: 8px; }
+.appShell .bookingPay { font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
+.appShell .applicationCard { padding: 14px 20px; }
+.appShell .applicationCard .statusBadge { background: #fff1c8; color: #73591b; border: 0; font-size: .85rem; }
+.appShell .applicationCard h2 { margin: 10px 0 4px; font-size: 1.35rem; line-height: 1.4; }
+.appShell .applicationCard h2 a { display: block; min-height: 50px; text-decoration: none; }
+.appShell .applicationCard .applicationPay { margin: 0 0 10px; font-size: .95rem; line-height: 1.5; }
+.appShell .applicationSchedule { display: grid; gap: 2px; margin: 0 0 8px; font-size: .95rem; line-height: 1.5; }
+.appShell .applicationLocation { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 18px; color: var(--muted); font-size: .9rem; }
+.appShell .applicationLocation svg { flex-shrink: 0; margin-top: 2px; }
+.appShell .applicationCard .applicationActions { margin: 0; padding: 0; border: 0; }
+.appShell .applicationCard .withdrawTrigger { padding: 10px 0; min-height: 50px; justify-content: flex-start; font-weight: 650; }
+.appShell .invitePage .qrCard { border: 1px solid rgb(255 255 255 / 80%); background: rgb(255 255 255 / 40%); box-shadow: inset 0 1px 0 #fff, 0 4px 20px rgb(49 53 38 / 3%); backdrop-filter: blur(18px); }
+.appShell .invitationHeading { grid-template-columns: 58px minmax(0,1fr); gap: 14px; margin-bottom: 22px; }
+.appShell .invitationPhoto { width: 58px; height: 58px; border-radius: 50%; overflow: hidden; border: 0; }
+.appShell .invitationPhoto .imagePlaceholder { border: 0; }
+@media (prefers-reduced-transparency: reduce) { .appShell .invitePage .qrCard { background: #fafbf6; backdrop-filter: none; } }
+
+/* Lower glyphs without moving touch targets or the selected glow. */
+@media (max-width: 760px) {
+  .appShell .mobileNav a > svg { transform: translateY(3px); }
+}
+
+/* Real street map; attribution remains separate from the large directions link. */
+.realJobMap { position: relative; height: 286px; overflow: hidden; isolation: isolate; background: #e9ece4; }
+.realMapCanvas { position: absolute; inset: 0 0 50px; z-index: 0; background: #e9ece4; }
+.realMapCanvas .leaflet-container { font-family: inherit; }
+.appShell .realMapOpen { position: absolute; inset: 0 0 50px; z-index: 1; display: block; color: var(--ink); text-decoration: none; padding: 0; }
+.appShell .mapAttribution { position: absolute; bottom: 0; left: 0; right: 0; min-height: 50px; display: flex; justify-content: center; align-items: center; padding: 8px; font-size: 12px; line-height: 1.3; background: rgb(255 255 255 / 82%); color: #50594d; }
+.realJobMap .bookingMapAction { bottom: 10px; min-height: 50px; font-size: .8rem; }
+.mapLoadStatus { position: absolute; left: 16px; right: 16px; top: 16px; padding: 10px; background: rgb(255 255 255 / 92%); border-radius: 6px; font-size: .85rem; }
+.mapMarker { background: none; border: 0; }
+.mapPin { display: block; width: 24px; height: 24px; position: relative; }
+.mapPinDot { position: absolute; inset: 3px; border: 3px solid white; border-radius: 50%; background: #344d43; box-shadow: 0 1px 7px #0005; }
+.mapPinJob .mapPinDot { background: #ffb900; border-color: #252923; }
+.mapPinLabel { position: absolute; top: -28px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 4px 7px; border-radius: 4px; background: #fffef8; box-shadow: 0 2px 8px #0002; font: 600 14px/1.3 var(--font-body); color: #252923; }
+.routeDialog .realJobMap { margin-bottom: 16px; border-radius: 6px; }
+.appShell .realMapCanvas img.leaflet-tile { max-width: none !important; max-height: none !important; }
+
+.mapCredits { position: absolute; bottom: 0; inset-inline: 0; display: flex; gap: 10px; height: 50px; background: rgb(255 255 255 / 88%); }
+.appShell .mapCredits .mapAttribution { position: static; flex: 1; background: none; min-width: 0; }
+.appShell .mapCorrection { display: flex; align-items: center; justify-content: center; padding: 8px 12px; min-height: 50px; min-width: 70px; font-size: 12px; color: #50594d; }
+.mapRouteSummary { position: absolute; left: 12px; bottom: 12px; display: grid; gap: 3px; max-width: calc(100% - 180px); padding: 6px 8px; background: rgb(255 254 248 / 94%); border-radius: 5px; color: #252923; font-size: .7rem; line-height: 1.3; }
+.appShell .mapCredits .mapAttribution { flex-direction: column; gap: 2px; }
+
+.appShell .mapRouteSummary b { white-space: normal; overflow-wrap: normal; min-width: 0; }
+
+/* Compact map and preferences; map credits sit below the booking action. */
+.realJobMap { height: 180px; }
+.realMapCanvas, .appShell .realMapOpen { inset: 0; }
+.appShell .mapCredits { position: static; height: auto; min-height: 50px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 10px; margin-top: 10px; background: transparent; }
+.appShell .mapCredits a { min-height: 50px; padding: 8px 0; font-size: 11px; line-height: 1.3; color: #686d64; text-decoration: none; justify-content: center; }
+.appShell .applicationProgress { display: flex; width: fit-content; min-height: 50px; padding: 8px 0; margin-bottom: 10px; justify-content: flex-start; gap: 10px; font-weight: 650; }
+.appShell .preferencesPage .formPanel { padding-block: 12px; }
+.appShell .preferencesPage .checkRow,
+.appShell .preferencesPage .preferenceChecks .checkRow { min-height: 50px; padding: 8px 12px; align-items: center; line-height: 1.35; }
+.appShell .preferencesPage .checkRow strong { font-weight: 600; }
+.appShell .preferencesPage .checkRow input { flex-shrink: 0; }
+.appShell .preferencesPage .choice { min-height: 50px; padding-block: 4px; }
+.appShell .preferencesPage select { min-height: 50px; padding-block: 8px; line-height: 1.3; }
+.appShell .preferencesPage fieldset { margin-block: 18px; }
+.appShell .preferencesPage .formGrid { gap: 14px; }
+.appShell .preferencesPage .formPanel > .formGrid,
+.appShell .preferencesPage .formPanel > .checkRow,
+.appShell .preferencesPage .preferenceChecks { margin-bottom: 18px; }
+.appShell .preferencesPage .formActions { margin-top: 20px; }
+
+/* Quieter source footer; main application actions retain 50px targets. */
+.appShell .bookingBody .mapCredits { min-height: 30px; margin-top: 6px; gap: 0 10px; }
+.appShell .bookingBody .mapCredits a { min-height: 30px; padding: 2px 0; display: inline-flex; align-items: center; }

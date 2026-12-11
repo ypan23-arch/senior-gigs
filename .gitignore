@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env*
+*.tsbuildinfo
+test-results/
+*.log
+
+# Local workspace notes and the paused native experiment
+/AGENTS.md
+/HANDOFF.md
+/README.md
+/docs/
+/mobile/
